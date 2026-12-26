@@ -21,7 +21,7 @@ public class Task {
     }
 
     public static int getTaskCounter() {
-        // boolean hasDescription = description == null; // uncommenting this raises a compilation error
+        // boolean hasDescription = description != null; // uncommenting this raises a compilation error
         return taskCounter;
     }
 
